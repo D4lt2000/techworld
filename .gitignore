@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# SQLite and DB artifacts (do not commit these)
+my-project/database.db
+my-project/database.db-shm
+my-project/database.db-wal
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
